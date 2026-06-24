@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>السورية لتوريد الآلات - الروابط الرسمية</title>
+    <!-- استيراد خطوط جوجل العربية الاحترافية -->
+    <link rel="icon" type="image/png" href="logo.png">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- مكتبة أيقونات FontAwesome لوسائل التواصل والروابط -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --bg-color: #a3adc2; /* لون الخلفية المائل للأزرق الرمادي مثل الصورة */
+            --card-bg: rgba(255, 255, 255, 0.15); /* لون شفاف للأزرار */
+            --card-hover: rgba(255, 255, 255, 0.25);
+            --text-main: #1e293b; /* لون النصوص الأساسية */
+            --text-muted: #475569; /* لون الوصف */
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Cairo', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            background-image: linear-gradient(180deg, #b9c4da 0%, #a3adc2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 40px 20px;
+            color: var(--text-main);
+        }
+
+        .container {
+            width: 100%;
+            max-width: 520px;
+            text-align: center;
+            animation: fadeIn 0.8s ease-in-out;
+        }
+
+        /* الشعار والتصميم العلوي */
+        .logo-container {
+            margin-bottom: 20px;
+        }
+        
+        .logo-placeholder {
+		width: 100px; 
+    height: 100px;
+    background-color: transparent; 
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+        }
+
+        .logo-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+
+        h1 {
+            font-size: 1.6rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: #0f172a;
+        }
+
+        .bio {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: var(--text-muted);
+            margin-bottom: 25px;
+            padding: 0 10px;
+        }
+
+        /* أيقونات التواصل الاجتماعي */
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 35px;
+        }
+
+        .social-icons a {
+            color: var(--text-main);
+            font-size: 1.5rem;
+            transition: transform 0.3s ease, color 0.3s ease;
+        }
+
+        .social-icons a:hover {
+            transform: scale(1.2);
+            color: #2b4c7e;
+        }
+
+        /* قائمة الأزرار والروابط */
+        .links-list {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .link-item {
+            display: flex;
+            align-items: center;
+            background: var(--card-bg);
+            backdrop-filter: blur(5px);
+            -webkit-backdrop-filter: blur(5px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 16px;
+            padding: 12px 16px;
+            text-decoration: none;
+            color: var(--text-main);
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .link-item:hover {
+            background: var(--card-hover);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .link-avatar {
+    width: 45px;
+    height: 45px;
+    background: transparent; 
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.8rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+	margin-left: 15px; 
+        }
+
+        .link-text {
+            flex-grow: 1;
+            text-align: right;
+            font-size: 1.05rem;
+            font-weight: 600;
+        }
+
+        .link-icon-left {
+            font-size: 1.1rem;
+            opacity: 0.6;
+        }
+
+        /* تأثير الحركة عند دخول الصفحة */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <!-- القسم العلوي: الشعار والتعريف -->
+        <div class="logo-container">
+            <!-- استبدل src برابط شعار شركتك الفعلي -->
+            <div class="logo-placeholder">
+                <img src="logo.png" alt="شعار السورية" class="logo-img">
+            </div>
+        </div>
+
+        <h1>السورية لتوريد الآلات</h1>
+        <p class="bio">الشركة السورية لتوريد الآلات هي شركة هندسية استشارية متخصصة في توريد الآلات الصناعية وخطوط الإنتاج والتجهيزات الطبية إلى سوريا والشرق الأوسط.</p>
+
+        <!-- أيقونات التواصل الاجتماعي -->
+        <div class="social-icons">
+            <a href="https://instagram.com/SyrianMachinerySupply" target="_blank" title="إنستغرام"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/9639xxxxxxxx" target="_blank" title="واتساب"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://youtube.com/..." target="_blank" title="يوتيوب"><i class="fab fa-youtube"></i></a>
+            <a href="https://facebook.com/..." target="_blank" title="فيسبوك"><i class="fab fa-facebook-f"></i></a>
+        </div>
+
+        <!-- أزرار الروابط المخصصة للأشخاص والإدارة -->
+        <div class="links-list">
+
+            <!-- الرابط الأول: الموقع الإلكتروني -->
+            <a href="https://sms-g.com/" class="link-item" target="_blank">
+                <img src="logo.png" alt="الموقع الالكتروني" class="link-avatar">
+                <div class="link-text">الموقع الرسمي للشركة</div>
+                <div class="link-icon-left"><i class="fas fa-chevron-left"></i></div>
+            </a>
+
+            <!-- الرابط الثاني: الإدارة -->
+            <a href="https://wa.me/963955710695" class="link-item" target="_blank">
+                <img src="wh.png" alt="الإدارة" class="link-avatar">
+                <div class="link-text">الإدارة</div>
+                <div class="link-icon-left"><i class="fas fa-chevron-left"></i></div>
+            </a>
+
+            <!-- الرابط الثالث: م. عبدالله الحسن -->
+            <a href="https://wa.me/963991394368" class="link-item" target="_blank">
+                <img src="wh.png" alt="م. عبدالله الحسن" class="link-avatar">
+                <div class="link-text">م. عبدالله الحسن</div>
+                <div class="link-icon-left"><i class="fas fa-chevron-left"></i></div>
+            </a>
+
+            <!-- الرابط الرابع: م. عبدالرحمن حشيش -->
+            <a href="https://wa.me/963953597012" class="link-item" target="_blank">
+                <img src="wh.png" alt="م. عبدالرحمن حشيش" class="link-avatar">
+                <div class="link-text">م. عبدالرحمن حشيش</div>
+                <div class="link-icon-left"><i class="fas fa-chevron-left"></i></div>
+            </a>
+
+            <!-- الرابط الخامس: د. بشر وهيبة -->
+            <a href="https://wa.me/963935110947" class="link-item" target="_blank">
+                <img src="wh.png" alt="د. بشر وهيبة" class="link-avatar">
+                <div class="link-text">د. بشر وهيبة</div>
+                <div class="link-icon-left"><i class="fas fa-chevron-left"></i></div>
+            </a>
+
+            <a href="https://www.youtube.com/@syrianmachinerysupply/videos
+				" class="link-item" target="_blank">
+                <img src="y.png" alt="قناتنا على يوتيوب" class="link-avatar">
+                <div class="link-text">قناتنا على يوتيوب</div>
+                <div class="link-icon-left"><i class="fas fa-chevron-left"></i></div>
+            </a>
+
+            <a href="https://www.facebook.com/sms.g2018
+				" class="link-item" target="_blank">
+                <img src="f.png" alt="قناتنا على فيسبوك 1" class="link-avatar">
+                <div class="link-text">قناتنا على فيسبوك 1</div>
+                <div class="link-icon-left"><i class="fas fa-chevron-left"></i></div>
+            </a>
+
+
+            <a href="https://www.facebook.com/sms.g0
+				" class="link-item" target="_blank">
+                <img src="f.png" alt="قناتنا على فيسبوك 2" class="link-avatar">
+                <div class="link-text">قناتنا على فيسبوك 2</div>
+                <div class="link-icon-left"><i class="fas fa-chevron-left"></i></div>
+            </a>
+
+            <a href="https://www.instagram.com/sms_g00
+				" class="link-item" target="_blank">
+                <img src="i.png" alt="قناتنا على انستغرام" class="link-avatar">
+                <div class="link-text">قناتنا على انستغرام</div>
+                <div class="link-icon-left"><i class="fas fa-chevron-left"></i></div>
+            </a>
+
+
+
+        </div>
+    </div>
+
+</body>
+</html>
